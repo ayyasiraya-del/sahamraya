@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Stockbit Rayboy",
+  "description": "A professional stock trading journal and analytics dashboard for Indonesian traders. Features include trade journaling, performance metrics (Win Rate, P/L Ratio), strategy criteria for Scalping, BSJP, and Swing Trading, and AI-powered chart analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
